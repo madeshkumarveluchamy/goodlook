@@ -2,28 +2,27 @@ import React from 'react';
 import './css/CasementRodCollection.css';
 import rodImg from '../../../assets/uPVC_Casement_ Door_Banner (2).webp';
 import { Link } from "react-router-dom";
-import { FaCheckCircle } from 'react-icons/fa'; 
+import { FaCheckCircle } from 'react-icons/fa';
 
 const CasementRodCollection = () => {
   return (
     <section className="casement-rod-collection-section">
       <div className="container py-4 text-center">
-        
+
         <h1 className="casement-rod-main-title mb-2 stit">Casement uPVC Doors in Coimbatore</h1>
-    
-        
+
+
         <p className="casement-rod-sub-desc manrope-font mx-auto mb-5 sdes">
           Explore casement uPVC doors in Coimbatore, designed for modern homes<br className="d-none d-md-block" />  with
-durability, security, ventilation, smooth operation and lasting everyday comfort. 
+          durability, security, ventilation, smooth operation and lasting everyday comfort.
         </p>
 
-      
 
         <div className="casement-rod-display-window">
           <div className="casement-rod-showcase-card">
-            <img 
-              src={rodImg} 
-              alt="Premium Curtain rod Designs collections" 
+            <img
+              src={rodImg}
+              alt="Premium Curtain rod Designs collections"
               className="casement-rod-main-img"
             />
 
@@ -34,7 +33,7 @@ durability, security, ventilation, smooth operation and lasting everyday comfort
                     <span className="casement-bullet-diamond-small">❖</span> uPVC Casement Doors
                   </h4>
                   <p className="casement-overlay-rod-desc d-flex justify-content-even manrope-font mb-0 smin">
-                    Effortless to operate, simple to install, often without any drilling and versatile enough to suit any space. Sturdy in build, seamless in look. 
+                    Effortless to operate, simple to install, often without any drilling and versatile enough to suit any space. Sturdy in build, seamless in look.
                   </p>
                 </div>
                 <div className="col-12 col-md-4 text-md-end p-0 pb-3 pt-md-0">
@@ -59,7 +58,7 @@ durability, security, ventilation, smooth operation and lasting everyday comfort
            ======================================================== */}
         <div className="casement-features-exact-wrapper mt-5 pt-3 text-start">
           <div className="row g-4 manrope-font">
-            
+
             {/* Column 1 */}
             <div className="col-12 padding-manual col-md-4">
               <div className="casement-feature-item-box d-flex align-items-center gap-3 mb-3">

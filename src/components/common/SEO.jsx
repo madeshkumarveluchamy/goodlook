@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { structuredDataConfig } from "./structuredData";
 
 // Metadata configuration for all 34 routes
 const metaConfig = {
@@ -156,65 +157,55 @@ const SEO = () => {
   useEffect(() => {
     const currentPath = location.pathname;
     const currentMeta = metaConfig[currentPath] || metaConfig["/"];
+    const canonicalUrl = `https://goodlookhomedecor.com${currentPath === "/" ? "" : currentPath}`;
+    const defaultImage = "https://goodlookhomedecor.com/static/navlogo-Do5lOiGi.webp";
+    const currentImage = currentMeta.image || defaultImage;
+
+    // Helper to create or update meta tags
+    const setMetaTag = (attrName, attrValue, content) => {
+      let element = document.querySelector(`meta[${attrName}="${attrValue}"]`);
+      if (!element) {
+        element = document.createElement("meta");
+        element.setAttribute(attrName, attrValue);
+        document.head.appendChild(element);
+      }
+      element.setAttribute("content", content);
+    };
 
     // 1. Update document title
     document.title = currentMeta.title;
 
-    // 2. Manage meta description
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (!metaDescription) {
-      metaDescription = document.createElement("meta");
-      metaDescription.setAttribute("name", "description");
-      document.head.appendChild(metaDescription);
-    }
-    metaDescription.setAttribute("content", currentMeta.description);
+    // 2. Standard Meta Tags
+    setMetaTag("name", "description", currentMeta.description);
+    setMetaTag("name", "keywords", currentMeta.keywords);
+    setMetaTag("name", "robots", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
 
-    // 3. Manage meta keywords
-    let metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (!metaKeywords) {
-      metaKeywords = document.createElement("meta");
-      metaKeywords.setAttribute("name", "keywords");
-      document.head.appendChild(metaKeywords);
-    }
-    metaKeywords.setAttribute("content", currentMeta.keywords);
+    // 3. Open Graph Tags
+    setMetaTag("property", "og:type", "website");
+    setMetaTag("property", "og:site_name", "Good Look Home Decor");
+    setMetaTag("property", "og:title", currentMeta.title);
+    setMetaTag("property", "og:description", currentMeta.description);
+    setMetaTag("property", "og:url", canonicalUrl);
+    setMetaTag("property", "og:image", currentImage);
+    setMetaTag("property", "og:locale", "en_IN");
 
-    // 4. Manage Open Graph Title
-    let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (!ogTitle) {
-      ogTitle = document.createElement("meta");
-      ogTitle.setAttribute("property", "og:title");
-      document.head.appendChild(ogTitle);
-    }
-    ogTitle.setAttribute("content", currentMeta.title);
+    // 4. X / Twitter Card Tags
+    setMetaTag("name", "twitter:card", "summary_large_image");
+    setMetaTag("name", "twitter:title", currentMeta.title);
+    setMetaTag("name", "twitter:description", currentMeta.description);
+    setMetaTag("name", "twitter:image", currentImage);
+    setMetaTag("name", "twitter:url", canonicalUrl);
 
-    // 5. Manage Open Graph Description
-    let ogDescription = document.querySelector('meta[property="og:description"]');
-    if (!ogDescription) {
-      ogDescription = document.createElement("meta");
-      ogDescription.setAttribute("property", "og:description");
-      document.head.appendChild(ogDescription);
-    }
-    ogDescription.setAttribute("content", currentMeta.description);
-
-    // 6. Manage Open Graph URL
-    let ogUrl = document.querySelector('meta[property="og:url"]');
-    if (!ogUrl) {
-      ogUrl = document.createElement("meta");
-      ogUrl.setAttribute("property", "og:url");
-      document.head.appendChild(ogUrl);
-    }
-    ogUrl.setAttribute("content", window.location.href);
-
-    // 7. Manage Canonical Link
+    // 5. Manage Canonical Link
     let canonicalLink = document.querySelector('link[rel="canonical"]');
     if (!canonicalLink) {
       canonicalLink = document.createElement("link");
       canonicalLink.setAttribute("rel", "canonical");
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.setAttribute("href", window.location.origin + currentPath);
+    canonicalLink.setAttribute("href", canonicalUrl);
 
-    // 8. Manage Google Analytics (gtag.js) for listed pages only
+    // 6. Manage Google Analytics (gtag.js) for listed pages only
     if (metaConfig[currentPath]) {
       if (!window.dataLayer) {
         const gtagScript = document.createElement("script");
@@ -238,6 +229,19 @@ const SEO = () => {
           page_title: currentMeta.title
         });
       }
+    }
+
+    // 7. Manage Structured Data (JSON-LD Schema)
+    const currentStructuredData = structuredDataConfig[currentPath] || structuredDataConfig["/"];
+    let structuredDataScript = document.getElementById("structured-data-schema");
+    if (!structuredDataScript) {
+      structuredDataScript = document.createElement("script");
+      structuredDataScript.setAttribute("type", "application/ld+json");
+      structuredDataScript.setAttribute("id", "structured-data-schema");
+      document.head.appendChild(structuredDataScript);
+    }
+    if (currentStructuredData) {
+      structuredDataScript.textContent = JSON.stringify(currentStructuredData, null, 2);
     }
 
   }, [location]);
