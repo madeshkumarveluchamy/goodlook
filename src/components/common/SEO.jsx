@@ -5,9 +5,9 @@ import { structuredDataConfig } from "./structuredData";
 // Metadata configuration for all 34 routes
 const metaConfig = {
   "/": {
-    title: "Upvc doors and windows in coimbatore | Good Look Home",
-    description: "Explore quality uPVC doors, windows & custom mosquito nets in Coimbatore from Good Look Home. Backed by 24+ years of experience. Get a free quote today!",
-    keywords: "uPVC doors Coimbatore, uPVC windows, mosquito net Coimbatore, custom blinds, luxury curtains, home decor, Good Look Home"
+    title: "Best uPVC Windows in Coimbatore | Good Look Home",
+    description: "Looking for the best uPVC windows in Coimbatore? Good Look Home offers custom uPVC windows, doors & mosquito nets backed by 24+ years of expertise. Get a quote!",
+    keywords: "Best uPVC windows in coimbatore,uPVC doors Coimbatore, uPVC windows, mosquito net Coimbatore, custom blinds, luxury curtains, home decor, Good Look Home"
   },
   // UPVC Doors
   "/our-collections/upvc-doors/casement-doors": {
@@ -110,14 +110,14 @@ const metaConfig = {
   },
   // Story, Profile, Curtains, Blinds, Contact, Blog, Privacy Policy
   "/our-story": {
-    title: "Upvc manufacturers in coimbatore | Good Look Home",
-    description: "Discover Good Look Home’s 24+ years of experience in providing quality uPVC doors, windows & durable insect screens in Coimbatore. Learn about our legacy!",
-    keywords: "about us, Good Look Home Decor story, interior decor history, Coimbatore decor company"
+    title: "uPVC Windows Installation Coimbatore | Good Look Home Decor",
+    description: "Get professional uPVC windows installation in Coimbatore from Good Look Home Decor. Durable, modern designs with seamless insect protection. Call today!",
+    keywords: "uPVC Windows Installation in Coimbatore,about us, Good Look Home Decor story, interior decor history, Coimbatore decor company"
   },
   "/our-collections/upvc-profile": {
-    title: "High Quality uPVC Profile Systems | Good Look Home Decor",
-    description: "Discover the structural engineering behind our uPVC doors and windows. Multi-chambered profiles designed for acoustics, energy saving, and durability.",
-    keywords: "uPVC profiles, multi-chambered profiles, window profile technology, durable uPVC material, Coimbatore"
+    title: "uPVC Windows Manufacturer in Coimbatore | Good Look Home Decor",
+    description: "Premium uPVC windows manufacturer in Coimbatore. Good Look Home Decor offers low-maintenance, custom designs for homes & offices. Call us today!",
+    keywords: "uPVC Windows Manufacturer in Coimbator,uPVC profiles, multi-chambered profiles, window profile technology, durable uPVC material, Coimbatore"
   },
   "/curtains-blinds/curtains": {
     title: "Window curtains in coimbatore | Good Look Home",
@@ -130,9 +130,9 @@ const metaConfig = {
     keywords: "window blinds Coimbatore, zebra blinds, roller blinds, wooden blinds, Roman blinds, vertical blinds"
   },
   "/contact-us": {
-    title: "Upvc window dealers in coimbatore | Good Look Home",
-    description: "Contact Good Look Home in Sanganoor, Coimbatore for custom uPVC windows, doors & mosquito net solutions. Call 94434 09613 for a free site visit today!",
-    keywords: "contact Good Look Home Decor, Coimbatore office, call decor company, address, email"
+    title: "uPVC Windows Dealers in Coimbatore | Good Look Home Decor",
+    description: "Looking for top uPVC windows dealers in Coimbatore? Good Look Home Decor offers durable, energy-efficient uPVC windows for homes & offices. Contact us today!",
+    keywords: "uPVC windows dealers in Coimbatore,contact Good Look Home Decor, Coimbatore office, call decor company, address, email"
   },
   "/blog": {
     title: "Home decor and upvc guide in coimbatore | Good Look Home",

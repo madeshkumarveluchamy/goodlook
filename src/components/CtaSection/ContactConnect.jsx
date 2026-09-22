@@ -52,9 +52,7 @@ const ContactConnect = () => {
         <div className="text-center mb-5">
           <h2 className="connect-main-title mb-3 stit">Let's Connect</h2>
           <p className="connect-top-desc hanken-grotesk-font mx-auto sdes">
-            We'd love to hear from you. Reach out to our team for professional
-            inquiries regarding our durable and energy-efficient UPVC
-            installations for your home or business.
+            We'd love to hear from you. Reach out to our team of uPVC windows dealers in Coimbatore for professional inquiries regarding our durable & energy efficient UPVC installations for your home.
           </p>
         </div>
 
