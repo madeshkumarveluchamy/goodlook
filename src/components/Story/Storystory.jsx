@@ -19,7 +19,7 @@ const Storystory = () => {
             </span>
             
             <h2 className="story-title-header font-serif mb-4 stit">
-              Precision uPVC <br /> & For Elevated Living
+              uPVC Windows <br /> Installation in Coimbatore
             </h2>
 
             {/* CENTERAL DECORATIVE THUMBNAIL IMAGE */}

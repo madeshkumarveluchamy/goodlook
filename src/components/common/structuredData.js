@@ -112,7 +112,7 @@ export const structuredDataConfig = {
 
   // Our Collections - uPVC Profile
   "/our-collections/upvc-profile": {
-    "@context": "https://schema.org",
+    "@context": "https://schema.org/",
     "@graph": [
       {
         "@type": "Organization",
@@ -185,7 +185,34 @@ export const structuredDataConfig = {
         "publisher": {
           "@id": "https://goodlookhomedecor.com/#organization"
         },
-        "inLanguage": "en-IN"
+        "inLanguage": "en-IN",
+        "breadcrumb": {
+          "@id": "https://goodlookhomedecor.com/our-collections/upvc-profile#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://goodlookhomedecor.com/our-collections/upvc-profile#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://goodlookhomedecor.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Our Collections",
+            "item": "https://goodlookhomedecor.com/our-collections"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "uPVC Profile",
+            "item": "https://goodlookhomedecor.com/our-collections/upvc-profile"
+          }
+        ]
       }
     ]
   },

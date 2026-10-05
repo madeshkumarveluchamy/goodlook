@@ -115,7 +115,7 @@ const metaConfig = {
     keywords: "uPVC Windows Installation in Coimbatore,about us, Good Look Home Decor story, interior decor history, Coimbatore decor company"
   },
   "/our-collections/upvc-profile": {
-    title: "uPVC Windows Manufacturer in Coimbatore | Good Look Home Decor",
+    title: "uPVC Windows Manufacturer in Coimbatore | Good Look Home",
     description: "Premium uPVC windows manufacturer in Coimbatore. Good Look Home Decor offers low-maintenance, custom designs for homes & offices. Call us today!",
     keywords: "uPVC Windows Manufacturer in Coimbator,uPVC profiles, multi-chambered profiles, window profile technology, durable uPVC material, Coimbatore"
   },
