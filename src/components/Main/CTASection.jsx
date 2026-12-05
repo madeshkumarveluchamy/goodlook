@@ -57,7 +57,7 @@ const CTASection = () => {
           </h2>
           
           <p className="cta-sub-description fw-light mb-4 mx-auto hanken-grotesk-font sdes">
-            Discover how twenty-one years of architectural excellence can redefine your everyday life.
+            Discover how twenty four years of architectural excellence can redefine your everyday life.
           </p>
 
           <form onSubmit={handleSubscribe} className="cta-inline-form-box d-flex align-items-stretch mx-auto mt-4">
